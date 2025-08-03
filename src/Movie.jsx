@@ -1,9 +1,7 @@
-
 import { useState, useEffect } from 'react';
 import "./movie.css";
 import { AiOutlineSearch } from "react-icons/ai";
 import axios from "axios";
-
 function Movie() {
   const [movies, setMovies] = useState([]);
   const [searchQuery, setSearchQuery] = useState('');
